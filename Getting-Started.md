@@ -12,4 +12,4 @@
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/gidansey/php_gsa_store.git
+   git clone https://github.com/gidansey/php_gsa_store.wiki.git
